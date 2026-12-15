@@ -1,5 +1,7 @@
 # Second Look — Four Mismatched Postcards
 
+[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20spot%20the%20difference%20game%20%C2%B7%20%24100%20top--50-purple)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
 A spot-the-difference game in four hand-painted (in code) postcards:
 The Clockwork Greenhouse (7 differences), Kite Festival over the Rooftops (8),
 The Night Train Dining Car (9) and The Reef Post Office (10) — 34 differences
